@@ -18,3 +18,8 @@ with classical latex format $ a $
 with an image
 
 \alpha
+
+a
+-
+b
+
