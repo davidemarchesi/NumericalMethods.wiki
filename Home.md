@@ -15,4 +15,4 @@ try a site)
 try an equation random
 with classical latex format $ a $
 with an image
-![try](https://latex.codecogs.com/png.download?%5Cinline%20%5Cfrac%7Ba%7D%7Bb%7D)
+![try](https://latex.codecogs.com/png.latex?%5Cinline%20%5Cfrac%7Ba%7D%7Bb%7D)
