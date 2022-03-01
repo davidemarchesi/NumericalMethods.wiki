@@ -1,0 +1,1 @@
+that's a test to see if latex works with the extension $ax+b=0$
