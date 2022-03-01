@@ -19,5 +19,5 @@ with an image
 
 \alpha
 
-![try](<img src="http://www.sciweavers.org/tex2img.php?eq=%5Cfrac%7Ba%7D%7Bb%7D&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt="\frac{a}{b}" width="17" height="40" />)
+![try]([img]https://bit.ly/1LE6slR[/img])
 
