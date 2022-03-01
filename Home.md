@@ -17,4 +17,4 @@ with classical latex format $ a $
 
 with an image
 
-! [try](https://latex.codecogs.com/png.latex?%5Cinline%20%5Cfrac%7Ba%7D%7Bb%7D)
+![lagrida_latex_editor](https://user-images.githubusercontent.com/98289949/156227671-04a62c92-da20-4070-8d96-435e4d55f6a8.png)
