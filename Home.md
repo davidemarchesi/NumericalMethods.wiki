@@ -1,3 +1,5 @@
 Welcome to the NumericalMethods wiki!
-that's a excercise
-$$ ax+bm $$
+#try something
+* here it is
+1.get
+2.git
