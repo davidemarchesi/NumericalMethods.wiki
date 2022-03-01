@@ -8,7 +8,7 @@ Welcome to the NumericalMethods wiki!
 try a site)
 [papere](http://www.papere.it)
 
-![ok lets go](https://images.app.goo.gl/bTibxBiEWquJB5i7A//)
+![ok lets go](https://images.app.goo.gl/bTibxBiEWquJB5i7A)
 
 ! [try again](https://images.app.goo.gl/AJRyxyXJWF7KHmoZA)
 
