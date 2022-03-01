@@ -10,7 +10,7 @@ try a site)
 
 ![ok lets go](https://images.app.goo.gl/bTibxBiEWquJB5i7A)
 
-! [try again](https://images.app.goo.gl/AJRyxyXJWF7KHmoZA)
+![try again](https://images.app.goo.gl/AJRyxyXJWF7KHmoZA)
 
 try an equation random
 with classical latex format $ a $
