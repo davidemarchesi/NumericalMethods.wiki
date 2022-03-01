@@ -19,5 +19,5 @@ with an image
 
 \alpha
 
-![try]([img]https://bit.ly/1LE6slR[/img])
+![try](https://bit.ly/1LE6slR[/img])
 
